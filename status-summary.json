@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:18:54Z",
+  "generatedAt": "2026-12-28T04:19:30Z",
   "jurisdictions": [
     {
       "checkFailed": true,
@@ -287,9 +287,9 @@
       "id": "US-NV",
       "kind": "state",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-12-28T04:19:30Z",
       "name": "Nevada",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -297,9 +297,9 @@
       "id": "US-NH",
       "kind": "state",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-12-28T04:19:30Z",
       "name": "New Hampshire",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -417,9 +417,9 @@
       "id": "US-SD",
       "kind": "state",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-12-28T04:19:30Z",
       "name": "South Dakota",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -427,9 +427,9 @@
       "id": "US-TN",
       "kind": "state",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-12-28T04:19:30Z",
       "name": "Tennessee",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -437,9 +437,9 @@
       "id": "US-TX",
       "kind": "state",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-12-28T04:19:30Z",
       "name": "Texas",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -507,9 +507,9 @@
       "id": "US-WY",
       "kind": "state",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-12-28T04:19:30Z",
       "name": "Wyoming",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -573,6 +573,6 @@
     }
   ],
   "monitorLastRun": "2026-12-27T17:26:42Z",
-  "revision": 73,
+  "revision": 74,
   "schema": 1
 }
