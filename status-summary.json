@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:25:12Z",
+  "generatedAt": "2026-12-28T04:25:49Z",
   "jurisdictions": [
     {
       "checkFailed": true,
@@ -527,9 +527,9 @@
       "id": "US-PR",
       "kind": "territory",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-11-21T18:05:41Z",
       "name": "Puerto Rico",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -537,9 +537,9 @@
       "id": "US-GU",
       "kind": "territory",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-11-21T18:05:41Z",
       "name": "Guam",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": true,
@@ -547,9 +547,9 @@
       "id": "US-VI",
       "kind": "territory",
       "lastChecked": "2026-12-26T16:54:09Z",
-      "lastVerified": null,
+      "lastVerified": "2026-11-21T18:05:41Z",
       "name": "U.S. Virgin Islands",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "unavailable"
     },
     {
       "checkFailed": false,
@@ -557,9 +557,9 @@
       "id": "US-AS",
       "kind": "territory",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-12-28T04:18:03Z",
       "name": "American Samoa",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -567,12 +567,12 @@
       "id": "US-MP",
       "kind": "territory",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-12-28T04:25:49Z",
       "name": "Northern Mariana Islands",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     }
   ],
   "monitorLastRun": "2026-12-27T17:26:42Z",
-  "revision": 83,
+  "revision": 84,
   "schema": 1
 }
