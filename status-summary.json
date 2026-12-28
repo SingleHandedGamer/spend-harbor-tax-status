@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:24:35Z",
+  "generatedAt": "2026-12-28T04:25:12Z",
   "jurisdictions": [
     {
       "checkFailed": true,
@@ -7,9 +7,9 @@
       "id": "US",
       "kind": "federal",
       "lastChecked": "2026-12-06T19:23:54Z",
-      "lastVerified": null,
+      "lastVerified": "2026-11-21T18:05:41Z",
       "name": "Federal",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "unavailable"
     },
     {
       "checkFailed": false,
@@ -136,10 +136,10 @@
       "coverage": "not_built",
       "id": "US-IL",
       "kind": "state",
-      "lastChecked": null,
-      "lastVerified": null,
+      "lastChecked": "2026-12-27T17:26:42Z",
+      "lastVerified": "2026-12-28T03:50:58Z",
       "name": "Illinois",
-      "reviewStatus": "unavailable"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -573,6 +573,6 @@
     }
   ],
   "monitorLastRun": "2026-12-27T17:26:42Z",
-  "revision": 82,
+  "revision": 83,
   "schema": 1
 }
