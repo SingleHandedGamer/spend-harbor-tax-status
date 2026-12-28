@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:26:29Z",
+  "generatedAt": "2026-12-28T04:27:04Z",
   "jurisdictions": [
     {
       "checkFailed": true,
@@ -117,9 +117,9 @@
       "id": "US-HI",
       "kind": "state",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-12-28T04:27:04Z",
       "name": "Hawaii",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -573,6 +573,6 @@
     }
   ],
   "monitorLastRun": "2026-12-27T17:26:42Z",
-  "revision": 85,
+  "revision": 86,
   "schema": 1
 }
