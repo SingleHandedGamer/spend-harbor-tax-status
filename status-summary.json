@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:19:30Z",
+  "generatedAt": "2026-12-28T04:20:22Z",
   "jurisdictions": [
     {
       "checkFailed": true,
@@ -27,9 +27,9 @@
       "id": "US-AK",
       "kind": "state",
       "lastChecked": "2026-12-27T17:26:42Z",
-      "lastVerified": null,
+      "lastVerified": "2026-12-28T04:19:30Z",
       "name": "Alaska",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -573,6 +573,6 @@
     }
   ],
   "monitorLastRun": "2026-12-27T17:26:42Z",
-  "revision": 74,
+  "revision": 75,
   "schema": 1
 }
