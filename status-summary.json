@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:23:53Z",
+  "generatedAt": "2026-12-28T04:24:35Z",
   "jurisdictions": [
     {
       "checkFailed": true,
@@ -519,7 +519,7 @@
       "lastChecked": "2026-12-27T17:26:42Z",
       "lastVerified": "2026-11-21T18:05:41Z",
       "name": "District of Columbia",
-      "reviewStatus": "review_needed"
+      "reviewStatus": "reviewed"
     },
     {
       "checkFailed": false,
@@ -573,6 +573,6 @@
     }
   ],
   "monitorLastRun": "2026-12-27T17:26:42Z",
-  "revision": 81,
+  "revision": 82,
   "schema": 1
 }
